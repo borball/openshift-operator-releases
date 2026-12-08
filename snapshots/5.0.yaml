@@ -1,0 +1,21 @@
+# Last updated: 2026-12-08T13:29:48Z
+"5.0.3":
+  _first_seen_at: 2026-11-25T18:40:33Z
+  _fast_promoted_at: 2026-11-30T12:28:36Z
+  cluster-logging: v6.7.0
+  lifecycle-agent: v5.0.0
+  local-storage-operator: v5.0.0-202611250233
+  lvms-operator: v5.0.0
+  ptp-operator: v5.0.0-202611250233
+  redhat-oadp-operator: v1.6.2
+  sriov-network-operator: v5.0.0-202611241947
+"5.0.1":
+  _first_seen_at: 2026-11-04T21:17:22Z
+  _fast_promoted_at: 2026-11-06T11:36:34Z
+  cluster-logging: v6.7.0
+  lifecycle-agent: v5.0.0
+  local-storage-operator: v5.0.0-202611030132
+  lvms-operator: v5.0.0
+  ptp-operator: v5.0.0-202611030132
+  redhat-oadp-operator: v1.6.2
+  sriov-network-operator: v5.0.0-202611030132
