@@ -114,7 +114,7 @@ CHANNEL_OVERRIDES_4_20="cluster-logging=stable-6.4" ./scripts/snapshot-operator-
 To reconstruct baselines for z-streams that predate the cron's first run:
 
 ```bash
-# Defaults: 4.18 → latest 20, 4.20 → latest 10, 4.22 → all
+# Defaults: 4.18 → latest 20, 4.20 → latest 10, 4.22 → all, 5.0 → all
 ./scripts/backfill-snapshots.sh
 
 # Override scope

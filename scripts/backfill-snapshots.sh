@@ -12,6 +12,7 @@
 #   BACKFILL_4_18=20   (latest N z-streams for 4.18)
 #   BACKFILL_4_20=10   (latest N z-streams for 4.20)
 #   BACKFILL_4_22=all  (all z-streams for 4.22)
+#   BACKFILL_5_0=all   (all z-streams for 5.0)
 
 set -euo pipefail
 
@@ -19,10 +20,11 @@ SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 REPO_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 SNAPSHOTS_DIR="$REPO_DIR/snapshots"
 
-OCP_VERSIONS="${OCP_VERSIONS:-4.18 4.20 4.22}"
+OCP_VERSIONS="${OCP_VERSIONS:-4.18 4.20 4.22 5.0}"
 BACKFILL_4_18="${BACKFILL_4_18:-20}"
 BACKFILL_4_20="${BACKFILL_4_20:-10}"
 BACKFILL_4_22="${BACKFILL_4_22:-999}"
+BACKFILL_5_0="${BACKFILL_5_0:-999}"
 
 REDHAT_PACKAGES="cluster-logging lifecycle-agent local-storage-operator lvms-operator ptp-operator redhat-oadp-operator sriov-network-operator"
 CERTIFIED_PACKAGES="sriov-fec"
@@ -33,6 +35,7 @@ OC_CATALOG="${OC_CATALOG:-oc-catalog.sh}"
 CHANNEL_OVERRIDES_4_18="${CHANNEL_OVERRIDES_4_18:-cluster-logging=stable-6.4}"
 CHANNEL_OVERRIDES_4_20="${CHANNEL_OVERRIDES_4_20:-cluster-logging=stable-6.4}"
 CHANNEL_OVERRIDES_4_22="${CHANNEL_OVERRIDES_4_22:-}"
+CHANNEL_OVERRIDES_5_0="${CHANNEL_OVERRIDES_5_0:-}"
 
 # Auth discovery for opm
 if [[ -z "${DOCKER_CONFIG:-}" ]]; then
@@ -428,7 +431,8 @@ main() {
 
 4.18: latest ${BACKFILL_4_18} z-streams
 4.20: latest ${BACKFILL_4_20} z-streams
-4.22: all z-streams"
+4.22: all z-streams
+5.0: all z-streams"
     git push && log "Pushed to remote"
   else
     log "No new data — all target z-streams already baselined"

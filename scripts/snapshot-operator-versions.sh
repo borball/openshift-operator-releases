@@ -22,7 +22,7 @@ SNAPSHOTS_DIR="$REPO_DIR/snapshots"
 ALERTS_DIR="$REPO_DIR/alerts"
 PENDING_DIR="$REPO_DIR/pending"
 
-OCP_VERSIONS="${OCP_VERSIONS:-4.18 4.20 4.22}"
+OCP_VERSIONS="${OCP_VERSIONS:-4.18 4.20 4.22 5.0}"
 LATEST_COUNT=5
 
 REDHAT_PACKAGES="cluster-logging lifecycle-agent local-storage-operator lvms-operator ptp-operator redhat-oadp-operator sriov-network-operator"
@@ -36,6 +36,7 @@ OC_CATALOG="${OC_CATALOG:-oc-catalog.sh}"
 CHANNEL_OVERRIDES_4_18="${CHANNEL_OVERRIDES_4_18:-cluster-logging=stable-6.4}"
 CHANNEL_OVERRIDES_4_20="${CHANNEL_OVERRIDES_4_20:-cluster-logging=stable-6.4}"
 CHANNEL_OVERRIDES_4_22="${CHANNEL_OVERRIDES_4_22:-}"
+CHANNEL_OVERRIDES_5_0="${CHANNEL_OVERRIDES_5_0:-}"
 TODAY=$(date -u +%Y-%m-%d)
 NOW=$(date -u +%Y-%m-%dT%H:%M:%SZ)
 NOW_HOUR=$(date -u +%Y-%m-%dT%H)
