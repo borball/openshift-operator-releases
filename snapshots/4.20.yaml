@@ -1,4 +1,14 @@
-# Last updated: 2026-12-15T16:07:01Z
+# Last updated: 2026-12-16T17:07:01Z
+"4.20.51":
+  _first_seen_at: 2026-12-15T16:07:01Z
+  _fast_promoted_at: 2026-12-16T17:07:01Z
+  cluster-logging: v6.4.7
+  lifecycle-agent: v4.20.8
+  local-storage-operator: v4.20.0-202612101519
+  lvms-operator: v4.20.3
+  ptp-operator: v4.20.0-202612101519
+  redhat-oadp-operator: v1.5.8
+  sriov-network-operator: v4.20.0-202612101519
 "4.20.50":
   _first_seen_at: 2026-12-12T12:07:01Z
   _fast_promoted_at: 2026-12-15T16:07:01Z
